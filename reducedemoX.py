@@ -1,9 +1,7 @@
 from functools import reduce
 
 checkeven = lambda no:(no % 2 == 0) 
-
 increment = lambda no:no+1
-
 addition = lambda a,b:a+b
 
 def main():
@@ -11,7 +9,7 @@ def main():
 
     print("Input data:",data)
 
-    fdata = filter(checkeven,data)
+    fdata = list(filter(checkeven,data))
 
     print("Data after filter",fdata)
 
